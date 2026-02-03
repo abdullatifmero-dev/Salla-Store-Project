@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cabin:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Rubik:wght@300..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./asest/css/Checkout.css">
+    <title>Checkout-page</title>
+</head>
+<body>
+    <header>
+          <nav>
+            <div class="nav-top">
+                <div class="left-nav">
+                    <ul>
+                        <li><a href="">Contact us</a></li>
+                        <li><a href="">Exchange or return policy</a></li>
+                        <li><a href="">Favorite</a></li>
+                        <li><a href=""  class="no-border">Ar/En</a></li>
+                    </ul>
+                </div>
+                <div class="right-nav">
+                    <div class="email-contact">
+                        <a href="">support@salla.sa</a>
+                        <img src="./asest/photo/email.svg" alt="email">
+                    </div> 
+                    <div class=" phone-content">
+                        <a href="">+966556754472</a>
+                        <img src="./asest/photo/call.svg" alt="call">
+                    </div>
+
+                </div>
+
+
+            </div>
+            <div class="main-nav">
+                <div class="left-section">
+                    <div class="logo-pro">
+                        <a href="./index.html"><img src="./asest/photo/sallastore-logo.png" alt="sallastore-logo"></a>
+                    </div>
+                </div>
+
+                <div class="right-section">
+                    <div class="container">
+                        <div class="content">
+                            <p>Shopping Cart</p>
+                            <span>1,200 SR </span>
+                        </div>
+                        <a href="./Cart.html">  <img src="./asest/photo/cart.svg" alt="cart"></a>
+                    </div>
+                    <div class="container">
+                        <div class="content">
+                            <p>Welcome</p>
+                            <div class="login">
+                                <a href=""><img src="./asest/photo/arrow.svg" alt="arrow"></a>
+                                <span>Login</span>
+                            </div>
+                        </div>
+                        <a href="./Info.html"><img src="./asest/photo/login.svg" alt="login"></a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="Check-out">
+        <h1>Check Out</h1>
+        <form action="" method="get">
+        <div class="container">
+            <div class="content">
+                <label for="first-name">First Name*</label>
+                <div class="input">
+                    <input type="text" id="first-name" name="" placeholder="First Name" required>
+                </div>
+            </div>
+            <div class="content">
+                <label for="last-name">Last Name*</label>
+                <div class="input">
+                    <input type="text" id="last-name" name="" placeholder="Last Name" required>
+                </div>
+        </div>
+        </div>
+        <div class="container">
+                <div class="content">
+                    <label for="Country">Country / Region*</label>
+                    <div class="input">
+                        <input type="text" id="Country" name="" placeholder="Country / Region" required>
+                    </div>
+                </div>
+                <div class="content">
+                    <label for="company-name">Company Name</label>
+                    <div class="input">
+                        <input type="text" id="company-name" name="" placeholder="Company (optional)">
+                    </div>
+                </div>
+        </div>
+        <div class="container">
+                <div class="content">
+                    <label for="street-address">Street Address*</label>
+                    <div class="input">
+                        <input type="text" id="street-address" name="" placeholder="Street Address" required>
+                    </div>
+                </div>
+                <div class="content">
+                    <label for="apartment">Apartment, suite, unit etc. (optional)</label>
+                    <div class="input">
+                        <input type="text" id="apartment" name="" placeholder="Apartment, suite, unit etc. (optional)">
+                    </div>
+                </div>
+        </div>
+            <div class="container Home">
+                <div class="content">
+                    <label for="city">City*</label>
+                    <div class="input">
+                        <input type="text" id="city" name="" placeholder="City" required>
+                    </div>
+                </div>
+                <div class="content">
+                    <label for="state">State*</label>
+                        <div class="input">
+                            <select name="" id="state">
+                                <option value="" hidden>State</option>
+                                <option value="">Syria</option>
+                                <option value="">USA</option>
+                                <option value="">Kanada</option>
+                                <option value="">KSA </option>
+                                <option value="">Qatar</option>
+                            </select>
+                        </div> 
+                </div>
+                <div class="content">
+                    <label for="postal-code">Postal Code*</label>
+                    <div class="input">
+                        <input type="text" id="postal-code" name="" placeholder="Postal Code" required>
+                    </div>
+                </div>
+            </div>    
+            <div class="container">
+                <div class="content">
+                    <label for="phone-number">Phone Number*</label>
+                    <div class="input">
+                        <input type="tel" id="phone-number" name="" placeholder="Phone Number" required>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="Continue-button">
+                <button type="submit">Continue to delivery</button>
+                <div class="content">
+                    <input type="checkbox">
+                    <p>Save my information for a faster checkout</p>
+                </div>
+        </form>
+        </section>
+
+        <section class="payment">
+
+            <h1>Payment Method</h1>
+            <p>All transactions are secure and encrypted.</p>
+
+            <form action="" method="post">
+                <div class="credit">
+                    
+                    <div class="Radio">
+                        <input type="radio" name="payment" id="" value="" class="radio">
+                    </div>
+
+                    <div class="content">
+                        <h2>Credit Card</h2>
+                        <p>We accept all major credit cards.</p>
+                    </div>
+                </div>
+                <div class="photo">
+                    <img src="./asest/photo/gpay.png" alt="gpay">
+                    <img src="./asest/photo/visa.png" alt="visa">
+                    <img src="./asest/photo/paypal.png" alt="paypal" >
+                    <img src="./asest/photo/paypass.png" alt="paypass">
+                </div>
+
+                <div class="input">
+                    <input type="text" name="card-number" id="" placeholder="Card Number">
+                    <input type="text" name="card-name" id="" placeholder="Name of card">
+                    <input type="text" name="expiration-date" id="" placeholder="Expiration date (MM/YY)">
+                    <input type="password" name="security-code" id="" placeholder="Security Code" img src="./asest/photo/eye.svg" >
+                </div>
+                    <div class="cash">
+                        <input type="radio" name="payment" id="" value="" class="radio">
+                        <div class="content">
+                        <h2>Cash on delivery</h2>
+                        <p>Pay with cash upon delivery.</p>
+                    </div>
+                    </div>
+
+                    <div class="paypoll">
+                    <input type="radio" name="payment" id="" value="" class="radio">
+                    <h2>Paypol</h2>
+                </div>
+
+                <button type="submit">Pay Now</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-top">
+            <div class="right">
+                <img src="./asest/photo/Subscribe.svg" alt="Subscribe">
+                <div class="content">
+                    <h3>Subscribe to the newsletter</h3>
+                    <p>Join now and get 10% off your next purchase!</p>
+                </div>
+            </div>
+            <div class="left">
+                <form action="" method="get">
+                    <div class="input">
+                    <input type="gmail"  id="gmail"  placeholder="Enter Your Email" >
+                    </div>
+                        <button>Subscribe</button>
+                </form>
+            </div>
+
+        </div>
+        <div class="main-footer">
+            <div class="copyright">
+                <p>All rights reserved to the basket platform © 2023</p>
+                <div class="right">
+                    <div class="photo">
+                        <img src="./asest/photo/mada.png" alt="mada">
+                        <img src="./asest/photo/paypal.png" alt="paypal">
+                        <img src="./asest/photo/master.png" alt="master">
+                        <img src="./asest/photo/visa.png" alt="visa">
+                    </div>
+                    <p>Tax Number:546987552 </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
